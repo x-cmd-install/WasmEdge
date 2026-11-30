@@ -14,11 +14,11 @@ x install WasmEdge
 
 ## Code insight
 
-Total: **278,818** lines of code across **842** files in the top 5 languages.
+Total: **278,867** lines of code across **842** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 164,908 | 13,782 | 19,792 | 428 |
+| Cpp | 164,957 | 13,784 | 19,797 | 428 |
 | CHeader | 45,610 | 10,566 | 7,916 | 366 |
 | CppHeader | 21,570 | 2,626 | 3,645 | 36 |
 | AssemblyGAS | 19,742 | 0 | 47 | 8 |
@@ -33,27 +33,27 @@ Total: **278,818** lines of code across **842** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.18.1` (2026-10-22)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 - **Assets in release**: 94
 
 ## Popularity
 
-- **Stars**: 10,874 · **Forks**: 1,231 · **Open issues**: 1,846 · **Contributors**: 280
+- **Stars**: 10,875 · **Forks**: 1,231 · **Open issues**: 1,847 · **Contributors**: 281
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 2856 · **Open PRs**: 70 · **Closed issues**: 1735 · **Open issues**: 111 · **Commits**: 5070
+- **Releases**: 135 · **Merged PRs**: 2857 · **Open PRs**: 73 · **Closed issues**: 1736 · **Open issues**: 111 · **Commits**: 5071
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 75 | 36 | 15 | 23 | 126 |
-| last60d | 2026-09-30 | 8 | 117 | 46 | 42 | 28 | 196 |
-| 90d | 2026-08-31 | 10 | 175 | 47 | 52 | 28 | 271 |
-| last180d | 2026-06-02 | 19 | 380 | 55 | 126 | 31 | 612 |
-| 360d | 2025-12-04 | 39 | 628 | 60 | 203 | 46 | 908 |
-| last720d | 2024-12-09 | 45 | 930 | 62 | 327 | 67 | 1302 |
+| 30d | 2026-10-31 | 0 | 76 | 39 | 16 | 22 | 127 |
+| last60d | 2026-10-01 | 5 | 115 | 48 | 42 | 28 | 197 |
+| 90d | 2026-09-01 | 10 | 175 | 50 | 52 | 28 | 272 |
+| last180d | 2026-06-03 | 18 | 377 | 58 | 127 | 31 | 613 |
+| 360d | 2025-12-05 | 39 | 629 | 63 | 204 | 46 | 909 |
+| last720d | 2024-12-10 | 45 | 931 | 65 | 327 | 67 | 1299 |
 
 ## Release assets
 
@@ -163,4 +163,4 @@ Install metadata for WasmEdge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T09:09:34Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:33:05Z._
