@@ -14,7 +14,7 @@ x install WasmEdge
 
 ## Code insight
 
-Total: **300,993** lines of code across **901** files in the top 5 languages.
+Total: **300,785** lines of code across **901** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -33,27 +33,27 @@ Total: **300,993** lines of code across **901** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.18.1` (2026-10-22)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 94
 
 ## Popularity
 
-- **Stars**: 10,878 · **Forks**: 1,231 · **Open issues**: 1,851 · **Contributors**: 286
+- **Stars**: 10,878 · **Forks**: 1,235 · **Open issues**: 1,854 · **Contributors**: 286
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 2870 · **Open PRs**: 65 · **Closed issues**: 1744 · **Open issues**: 107 · **Commits**: 5095
+- **Releases**: 135 · **Merged PRs**: 2873 · **Open PRs**: 67 · **Closed issues**: 1745 · **Open issues**: 109 · **Commits**: 5098
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 87 | 33 | 21 | 21 | 151 |
-| last60d | 2026-10-02 | 4 | 126 | 41 | 47 | 27 | 221 |
-| 90d | 2026-09-02 | 10 | 187 | 43 | 57 | 27 | 296 |
-| last180d | 2026-06-04 | 18 | 387 | 51 | 132 | 29 | 637 |
-| 360d | 2025-12-06 | 39 | 642 | 55 | 210 | 44 | 933 |
-| last720d | 2024-12-11 | 45 | 944 | 57 | 333 | 64 | 1323 |
+| 30d | 2026-11-03 | 0 | 88 | 34 | 21 | 22 | 154 |
+| last60d | 2026-10-04 | 3 | 128 | 43 | 46 | 29 | 224 |
+| 90d | 2026-09-04 | 10 | 186 | 45 | 58 | 29 | 299 |
+| last180d | 2026-06-06 | 18 | 388 | 53 | 133 | 31 | 640 |
+| 360d | 2025-12-08 | 39 | 639 | 57 | 211 | 46 | 936 |
+| last720d | 2024-12-13 | 45 | 943 | 59 | 333 | 66 | 1323 |
 
 ## Release assets
 
@@ -163,4 +163,4 @@ Install metadata for WasmEdge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:34:25Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:28:49Z._
