@@ -1,0 +1,260 @@
+about:
+  description: "WasmEdge is a lightweight, high-performance, and extensible WebAssembly runtime for cloud native, edge, and decentralized applications. It powers serverless apps, embedded functions, microservices, smart contracts, and IoT devices."
+  license: Apache-2.0
+  homepage: https://WasmEdge.org
+  head: 9626387
+  archived: false
+  latestVersion: "0.18.2-rc.1"
+  latestRelease: "0.18.1"
+  latestPrerelease: "0.18.2-rc.1"
+  collectedAt: 2026-12-08T13:33:17Z
+timeline:
+  created: 2019-11-29
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-07
+  lastRelease: 2026-10-22
+  lastPrerelease: 2026-12-07
+popularity:
+  star: 10881
+  watcher: 93
+  fork: 1242
+  release: 137
+  contributor: 286
+  pullRequest: 3680
+  issue: 1864
+language:
+  C++: 11901269
+  C: 246929
+  CMake: 233363
+  Pawn: 78758
+  Python: 57401
+  Shell: 43452
+  Rust: 15727
+  WebAssembly: 14073
+  HCL: 6927
+  Nix: 1981
+  Makefile: 1839
+  Linker Script: 1280
+  Objective-C++: 844
+  JavaScript: 479
+  Dockerfile: 102
+totalBytes: 12604424
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 2
+    mergedPR: 105
+    openPR: 44
+    closedIssue: 30
+    openIssue: 16
+    commit: 127
+  last60d:
+    since: 2026-10-09
+    release: 4
+    mergedPR: 148
+    openPR: 52
+    closedIssue: 56
+    openIssue: 25
+    commit: 232
+  last90d:
+    since: 2026-09-09
+    release: 12
+    mergedPR: 199
+    openPR: 55
+    closedIssue: 68
+    openIssue: 27
+    commit: 314
+  last180d:
+    since: 2026-06-11
+    release: 19
+    mergedPR: 394
+    openPR: 62
+    closedIssue: 141
+    openIssue: 29
+    commit: 606
+  last360d:
+    since: 2025-12-13
+    release: 41
+    mergedPR: 657
+    openPR: 66
+    closedIssue: 221
+    openIssue: 43
+    commit: 965
+  last720d:
+    since: 2024-12-18
+    release: 47
+    mergedPR: 962
+    openPR: 67
+    closedIssue: 345
+    openIssue: 61
+    commit: 1354
+total:
+  release: 137
+  mergedPR: 2896
+  openPR: 75
+  closedIssue: 1764
+  openIssue: 100
+  commit: 5134
+---
+path: /home/runner/.x-repo/github.com/WasmEdge/WasmEdge
+collectedAt: 2026-12-08T13:33:22Z
+loc:
+  Cpp:
+    code: 189310
+    comments: 18165
+    blanks: 21504
+    files: 476
+  CHeader:
+    code: 51486
+    comments: 11912
+    blanks: 8571
+    files: 394
+  CppHeader:
+    code: 21703
+    comments: 2646
+    blanks: 3660
+    files: 37
+  AssemblyGAS:
+    code: 19742
+    comments: 0
+    blanks: 47
+    files: 8
+  Assembly:
+    code: 8836
+    comments: 6
+    blanks: 58
+    files: 4
+  C:
+    code: 5799
+    comments: 450
+    blanks: 455
+    files: 18
+  CMake:
+    code: 5752
+    comments: 874
+    blanks: 847
+    files: 98
+  Bitbake:
+    code: 1853
+    comments: 41
+    blanks: 44
+    files: 1
+  JavaScript:
+    code: 1480
+    comments: 105
+    blanks: 156
+    files: 6
+  Json:
+    code: 1444
+    comments: 0
+    blanks: 0
+    files: 7
+  Sh:
+    code: 1428
+    comments: 127
+    blanks: 237
+    files: 18
+  Python:
+    code: 1356
+    comments: 62
+    blanks: 191
+    files: 1
+  Rust:
+    code: 602
+    comments: 11
+    blanks: 70
+    files: 10
+  WebAssembly:
+    code: 466
+    comments: 38
+    blanks: 31
+    files: 23
+  Xml:
+    code: 286
+    comments: 10
+    blanks: 6
+    files: 11
+  Hcl:
+    code: 273
+    comments: 1
+    blanks: 39
+    files: 6
+  Makefile:
+    code: 214
+    comments: 10
+    blanks: 50
+    files: 6
+  Yaml:
+    code: 90
+    comments: 0
+    blanks: 0
+    files: 2
+  Protobuf:
+    code: 70
+    comments: 10
+    blanks: 20
+    files: 1
+  Batch:
+    code: 68
+    comments: 0
+    blanks: 21
+    files: 1
+  Autoconf:
+    code: 54
+    comments: 22
+    blanks: 21
+    files: 3
+  Nix:
+    code: 52
+    comments: 4
+    blanks: 4
+    files: 1
+  Kotlin:
+    code: 47
+    comments: 0
+    blanks: 12
+    files: 2
+  Toml:
+    code: 43
+    comments: 2
+    blanks: 9
+    files: 5
+  LinkerScript:
+    code: 42
+    comments: 0
+    blanks: 3
+    files: 1
+  Prolog:
+    code: 36
+    comments: 0
+    blanks: 6
+    files: 3
+  ObjectiveCpp:
+    code: 31
+    comments: 2
+    blanks: 6
+    files: 1
+  Bash:
+    code: 27
+    comments: 0
+    blanks: 3
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5736
+    blanks: 1563
+    files: 41
+  Text:
+    code: 0
+    comments: 14
+    blanks: 0
+    files: 14
+total:
+  code: 312929
+  comments: 40280
+  blanks: 37652
+  files: 1200
+---
+
+---
+  - libwasmedgePluginWasiNN.so
