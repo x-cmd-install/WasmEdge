@@ -41,28 +41,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `0.18.2-rc.1` (2026-10-22)
-- **Last commit**: 2026-12-10
+- **Latest**: `0.18.2-rc.2` (2026-10-22)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 94
 
 ## Popularity
 
-- **Stars**: 10,882 · **Forks**: 1,244 · **Open issues**: 1,871 · **Contributors**: 286
+- **Stars**: 10,882 · **Forks**: 1,247 · **Open issues**: 1,877 · **Contributors**: 286
 
 ## Totals (cumulative)
 
-- **Releases**: 137 · **Merged PRs**: 2912 · **Open PRs**: 69 · **Closed issues**: 1771 · **Open issues**: 100 · **Commits**: 5161
+- **Releases**: 138 · **Merged PRs**: 2914 · **Open PRs**: 70 · **Closed issues**: 1775 · **Open issues**: 102 · **Commits**: 5162
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 112 | 38 | 32 | 19 | 151 |
-| last60d | 2026-10-11 | 4 | 163 | 47 | 62 | 26 | 256 |
-| 90d | 2026-09-11 | 12 | 211 | 49 | 74 | 28 | 341 |
-| last180d | 2026-06-13 | 18 | 398 | 55 | 144 | 30 | 633 |
-| 360d | 2025-12-15 | 41 | 668 | 60 | 226 | 44 | 992 |
-| last720d | 2024-12-20 | 47 | 977 | 61 | 350 | 62 | 1380 |
+| 30d | 2026-11-11 | 3 | 107 | 38 | 28 | 19 | 152 |
+| last60d | 2026-10-12 | 5 | 164 | 48 | 65 | 28 | 257 |
+| 90d | 2026-09-12 | 13 | 213 | 50 | 78 | 30 | 342 |
+| last180d | 2026-06-14 | 19 | 399 | 56 | 148 | 32 | 634 |
+| 360d | 2025-12-16 | 42 | 669 | 61 | 230 | 46 | 993 |
+| last720d | 2024-12-21 | 48 | 979 | 62 | 354 | 64 | 1381 |
 
 ## Release assets
 
@@ -172,4 +172,4 @@ Install metadata for WasmEdge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:21:23Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:34:18Z._
