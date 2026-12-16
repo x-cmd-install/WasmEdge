@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 10576,
       "digest": "sha256:6310e0554673589768390ce76f8c48d58bff86a5285b5cfdefc8e346ea863502",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:39:24Z",
       "updated_at": "2026-12-15T06:39:24Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/sbom.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 10612,
       "digest": "sha256:a0f7c79af67a4a557674d4bbbaf4ca0b9e65884ebcd8b374a87592e56cf61453",
-      "download_count": 20,
+      "download_count": 29,
       "created_at": "2026-12-15T10:51:39Z",
       "updated_at": "2026-12-15T10:51:40Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/SHA256SUM"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 104741910,
       "digest": "sha256:d726f09c9a832b43f5e01a9bd321759767cdaea3028314404e8e4a24631752e1",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-15T07:00:55Z",
       "updated_at": "2026-12-15T07:00:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-alpine3.23_aarch64_static.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 107009761,
       "digest": "sha256:91055734b03c841a253e8b8c3e75d54de55e506d2ce7b199fdba361b5e6a8dc1",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-15T07:00:55Z",
       "updated_at": "2026-12-15T07:00:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-alpine3.23_x86_64_static.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1241507,
       "digest": "sha256:4ff5b3aeda957cc3e8311528dc05c1ec44e3a54007f729278c42dd4035d1b82c",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-15T06:43:52Z",
       "updated_at": "2026-12-15T06:43:53Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-android_aarch64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 59453718,
       "digest": "sha256:2008e6f8f00e6341256d22571de460230ed201d6dee0e0862095bd491c9baecc",
-      "download_count": 5,
+      "download_count": 15,
       "created_at": "2026-12-15T06:42:02Z",
       "updated_at": "2026-12-15T06:42:10Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 96621821,
       "digest": "sha256:fe45a83d78406ddb962d78e0fd2b0273862e43e8feb0b64bf29b514d4f52e93b",
-      "download_count": 20,
+      "download_count": 28,
       "created_at": "2026-12-15T06:43:21Z",
       "updated_at": "2026-12-15T06:43:27Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-darwin_arm64_static.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 86734285,
       "digest": "sha256:fec8079d79e5a12f76b865cf469e489f6c2d90480c80630f78fb55bd42232ff8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:52:13Z",
       "updated_at": "2026-12-15T06:52:17Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-debian12_aarch64_static.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 89408124,
       "digest": "sha256:c21865c411ba638867bd1e12d636db9acdfd3648b43cf795487d9f212065f916",
-      "download_count": 20,
+      "download_count": 31,
       "created_at": "2026-12-15T06:52:13Z",
       "updated_at": "2026-12-15T06:52:17Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-debian12_x86_64_static.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 18938344,
       "digest": "sha256:c3e6bf0a71744daca0a37c05d6fc104ab39bf629fa4b7298b9f8ca2e68ef1426",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-15T06:44:14Z",
       "updated_at": "2026-12-15T06:44:16Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 25410227,
       "digest": "sha256:ab34ec54254b7a923feb16316b37a2a20807b737728e955bb7e965c833aba200",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-15T06:44:17Z",
       "updated_at": "2026-12-15T06:44:19Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 16588708,
       "digest": "sha256:ec086b1de79b7c4c40196ec3e754663ff828da165c58a608d55cc3e4e7f26771",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-15T06:44:20Z",
       "updated_at": "2026-12-15T06:44:21Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.xz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 22163880,
       "digest": "sha256:c53995c48b693ad2ae90b1f6b732b91c36420dc9976371de54c2385a936a66d2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:11Z",
       "updated_at": "2026-12-15T06:44:12Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.rpm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 27387179,
       "digest": "sha256:1d898bc1f69f4deee18b833ee32d39e1a2461ea95660eee33eb78f70aff12fec",
-      "download_count": 11,
+      "download_count": 21,
       "created_at": "2026-12-15T06:44:13Z",
       "updated_at": "2026-12-15T06:44:15Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 19484532,
       "digest": "sha256:eb2d257915948bcdaa0b9a3c913648cea4b4fd0d9d7e149e999aadb19df89926",
-      "download_count": 6,
+      "download_count": 14,
       "created_at": "2026-12-15T06:44:16Z",
       "updated_at": "2026-12-15T06:44:17Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.xz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 3957173,
       "digest": "sha256:952fa2b46225c44e5f41791f8b1341b93fe363c866e71a4ea0f7dfe052a73d8c",
-      "download_count": 43,
+      "download_count": 52,
       "created_at": "2026-12-15T06:39:27Z",
       "updated_at": "2026-12-15T06:39:27Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-src.tar.gz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 34106914,
       "digest": "sha256:23656d48c2c2ebeb90942373f76eea3c93b769495527785b809d671c0b8270c8",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-15T06:43:08Z",
       "updated_at": "2026-12-15T06:43:10Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-ubuntu20.04_aarch64.tar.gz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 35559757,
       "digest": "sha256:0586caf6c0f59747f6da2465808fe4160f61a5dbe71eaad0287b384ff49e0452",
-      "download_count": 47,
+      "download_count": 82,
       "created_at": "2026-12-15T06:43:33Z",
       "updated_at": "2026-12-15T06:43:35Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 27205632,
       "digest": "sha256:b087e9d275b10b8aa2447810a0358c681870dcab32c0697130936420b340c843",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:37Z",
       "updated_at": "2026-12-15T06:45:39Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows-msvc.msi"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 27136774,
       "digest": "sha256:4401e2ef8288256340eeaa18a1eba58fd95e9fa64242743eaa2dfec36eea774c",
-      "download_count": 14,
+      "download_count": 31,
       "created_at": "2026-12-15T06:45:34Z",
       "updated_at": "2026-12-15T06:45:35Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows-msvc.zip"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 25530368,
       "digest": "sha256:b89ba2dc2482c1f37eae93f2969f92c0286f4d5b2b390bf4870a505fd93553f4",
-      "download_count": 51,
+      "download_count": 79,
       "created_at": "2026-12-15T06:49:09Z",
       "updated_at": "2026-12-15T06:49:11Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows.msi"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 25548801,
       "digest": "sha256:ba99595f8b8fb8bc1c679276e8780c8bfdc82d86bf26a96cbc13f2ffb6b46d23",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-15T06:49:06Z",
       "updated_at": "2026-12-15T06:49:07Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 2403765,
       "digest": "sha256:da0d3c33cd17f17a4cac9a7efe089bc5ba00bb3a9cc2535c873b079e83a7838c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:18Z",
       "updated_at": "2026-12-15T06:44:19Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-darwin_24-arm64.tar.gz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 1659705,
       "digest": "sha256:14c1c9798e19468888f6a354ee3ba3247984444909db14a0d536beeb62254ecf",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:02Z",
       "updated_at": "2026-12-15T06:43:03Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 1796215,
       "digest": "sha256:03b614ea9269cb576b85d43cf5e28f71cd34f88649980821d214bc8b985db63b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:32Z",
       "updated_at": "2026-12-15T06:46:32Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 1845486,
       "digest": "sha256:0e6e25203c725ef1762da89543c16374d06061e124a8f6c04e34c39dfd3a2d7a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:16Z",
       "updated_at": "2026-12-15T06:46:16Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 1313552,
       "digest": "sha256:6503f12e69dec07ea4fa69d2c5f787562b6c61852583eea1cc98f6ffc602e598",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:43Z",
       "updated_at": "2026-12-15T06:44:43Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-arm-tl1-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 1499365,
       "digest": "sha256:ca5751202bbc55aa41b1ae7309757148404fe65d0462f0a37648068f1cbc4b0c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:58Z",
       "updated_at": "2026-12-15T06:46:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 1796759,
       "digest": "sha256:242e5e3f6afeb441d156eef56deb35fc776010c3dd1c11430f742bf8fafcaf5b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:53Z",
       "updated_at": "2026-12-15T06:45:54Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 3219212,
       "digest": "sha256:82ec84aa2f25df9fd31cc2ef6345853c1ea5042a64798bc6d944d9038d0c4250",
-      "download_count": 3,
+      "download_count": 8,
       "created_at": "2026-12-15T10:47:44Z",
       "updated_at": "2026-12-15T10:47:45Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_arm64.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 3243647,
       "digest": "sha256:40026c72a96741777a6071a39e5e2b176ee4d9bcefb8fec3816c197fa129068f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:47:47Z",
       "updated_at": "2026-12-15T10:47:48Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_x86_64.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 3552979,
       "digest": "sha256:1f7e700b2de5d7b3b10f3dd303fc83bc97595d42039189a35b5c4b2f82655268",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-15T10:51:24Z",
       "updated_at": "2026-12-15T10:51:26Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 3923179,
       "digest": "sha256:c597e32293aa515b5ae832a8fc77202cca72bbab56bef2e2ac2acc4c259b0757",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-15T10:51:30Z",
       "updated_at": "2026-12-15T10:51:31Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 3429877,
       "digest": "sha256:79ddf2f54082f498b39c75573cb4b2cfe4bdceb16eaf552116b1851dd31e185e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:47:49Z",
       "updated_at": "2026-12-15T10:47:51Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_aarch64.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 3669582,
       "digest": "sha256:d3306a6080e52804c9998293744e2f35e454a9ba8e1b47117a0cc4f23f7d0955",
-      "download_count": 29,
+      "download_count": 49,
       "created_at": "2026-12-15T10:51:36Z",
       "updated_at": "2026-12-15T10:51:36Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 3362653,
       "digest": "sha256:cc2c425cb8ec5c35b48719dd9ba8378159834419412ffea2add92d11f44ff811",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:47:52Z",
       "updated_at": "2026-12-15T10:47:53Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-windows_x86_64.zip"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 338577929,
       "digest": "sha256:dd81d8736e3324b2a19e5cbf71ed98abeb9c65b04e564390f82e3790ddb2321c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:47:55Z",
       "updated_at": "2026-12-15T10:48:20Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 243633134,
       "digest": "sha256:3319e9b0806ce3d1d5e8665f6db60529c7d9e1a987da466408d8a974df74ad45",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:48:21Z",
       "updated_at": "2026-12-15T10:48:40Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-windows_x86_64.zip"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 198121522,
       "digest": "sha256:03f57baabc05effd87eae3d6a7e633edf95c6befa6732f4686b1a70ffc3b8fb8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:48:42Z",
       "updated_at": "2026-12-15T10:48:57Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 3669583,
       "digest": "sha256:c9b3597cc181450a10a2c055624967a16caea5b886e1d6b88a79024355afc955",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:48:59Z",
       "updated_at": "2026-12-15T10:48:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 3289379,
       "digest": "sha256:57b4cc6bd35cb2ab2c1ae3c0b2552134439de585b5ab915b249175cfee373be3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T10:49:01Z",
       "updated_at": "2026-12-15T10:49:02Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-windows_x86_64.zip"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 29130826,
       "digest": "sha256:39856fabc3af45a65415c97497933a4045abcd73c1f88a673366a9fa603ffa55",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:50:10Z",
       "updated_at": "2026-12-15T06:50:11Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-mlx-0.18.2-darwin_24-arm64.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 176028,
       "digest": "sha256:79ae39a27372f1db225901e048ee467f6a33b3a59e7bec53d23c7a0ba3044a9a",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-15T06:47:28Z",
       "updated_at": "2026-12-15T06:47:28Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-openvino-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 179745,
       "digest": "sha256:e6c8d7646669a1d51f39da0e730d3f90dd3635a297e6ff55e4b530375a136476",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:54Z",
       "updated_at": "2026-12-15T06:44:54Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-openvino-genai-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 609072,
       "digest": "sha256:a2ae57af6e6a76df34887213708ba66aa6e4671b0669f68436a9cd55a2cc722a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:18Z",
       "updated_at": "2026-12-15T06:44:19Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 691802,
       "digest": "sha256:e98038bcbcb18c8dc49befbd73c88186903bf0b9b458ed449f8cfd9cef620b60",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:00Z",
       "updated_at": "2026-12-15T06:45:00Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 592274,
       "digest": "sha256:3c0c92a0f84c94936d8497861cce353189bff42e89c743c2c3e80b3b1eac816e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:58Z",
       "updated_at": "2026-12-15T06:44:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 327835,
       "digest": "sha256:bdcc4de586be451802668b395dca7764453d51b975d63fb77445f91360793618",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-15T06:46:51Z",
       "updated_at": "2026-12-15T06:46:52Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-pytorch-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 188580,
       "digest": "sha256:3c48307f338143de9ffdefcfc1da8f41356683b400d103cdca12868f8f3eab8c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:02Z",
       "updated_at": "2026-12-15T06:45:02Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-pytorch-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 139602,
       "digest": "sha256:ce62053f51f315cb069268e6608d48a364615c4c8af52237f504f73a2e3ba53e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:42:59Z",
       "updated_at": "2026-12-15T06:42:59Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-darwin_24-arm64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 197950,
       "digest": "sha256:f9c29b4bc137ae2ea5cf5d3a998ce05ee70f9daf80cbd96e61849f8c0eec7d2b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:15Z",
       "updated_at": "2026-12-15T06:44:16Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 208533,
       "digest": "sha256:e9fa90fcf3dd5263d7c2cff959058188cd1484a24dc2ee8657a563e3b4e4d0cd",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:58:24Z",
       "updated_at": "2026-12-15T06:58:24Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 172159,
       "digest": "sha256:afc19ddab87d197262b49647eaa2af08c16cfc050722f96d8919cd0fc8c7b14f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:36Z",
       "updated_at": "2026-12-15T06:44:36Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 726094,
       "digest": "sha256:c789ccbbb7c902dde7009cf4515c63e3cad19107a5f0cbf35cd952998b3f47d5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:44Z",
       "updated_at": "2026-12-15T06:43:44Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-darwin_24-arm64.tar.gz"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 780215,
       "digest": "sha256:e703cd0f48be383fa9f59f6c9b0946db54e1c94be6b4561a95fee63239b28c73",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:40Z",
       "updated_at": "2026-12-15T06:46:41Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 888817,
       "digest": "sha256:abde6b7ad3fbfbe75f5e699b96431a5165f1612a76fbc57f8c961f9e8160909e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:04Z",
       "updated_at": "2026-12-15T06:46:05Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 1101039,
       "digest": "sha256:ef43aefe9ec6420b2fb89763026760c073fb9e367ebfa5e8fb5c054e81999d92",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-15T06:45:49Z",
       "updated_at": "2026-12-15T06:45:50Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 464171,
       "digest": "sha256:27078d4c5645a111b97b38ebb8a301c0bc2d7cccc78ae2a37f4469c885961272",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:01Z",
       "updated_at": "2026-12-15T06:46:02Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-darwin_24-arm64.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 502165,
       "digest": "sha256:9b5c5de85b8c4120bc64ca9c6777093647cda6c1658d0e8f5f8061a16c417b20",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:40Z",
       "updated_at": "2026-12-15T06:46:41Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 527717,
       "digest": "sha256:94a90aad98cad04dfdbee088183f4d84dc2b6cc7c9a8b0524947958221ec5e09",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-15T06:45:26Z",
       "updated_at": "2026-12-15T06:45:26Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 560571,
       "digest": "sha256:aada687b37e0a7d8d1adf0d30494062d845c91e0cb686689d86404a47101ca79",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:51Z",
       "updated_at": "2026-12-15T06:44:51Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 181120,
       "digest": "sha256:eed9196b9aad19a55b71269af77218eb5ca1ad6f129c0502e74c7cd0340eda9e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:01Z",
       "updated_at": "2026-12-15T06:43:02Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-darwin_24-arm64.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 248719,
       "digest": "sha256:deed0f400410f29b2f9244a85c0e4c73b891480ff10e59e167e8fb2697d8211a",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:41Z",
       "updated_at": "2026-12-15T06:43:41Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 274483,
       "digest": "sha256:0161253eae2caf7ce7822f3ba1d610996027979c741bf9c4dd2d034d78764d35",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:08Z",
       "updated_at": "2026-12-15T06:45:08Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 213166,
       "digest": "sha256:96148b21ead4d68c99330d5c36216988dfe2b8631e59fadd8e90f648ff861e0f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:12Z",
       "updated_at": "2026-12-15T06:44:12Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 106960,
       "digest": "sha256:b477f4a978f6d8d9d911e20905d2c3d386dc8880da0826a35f7b6968593f50e2",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:42Z",
       "updated_at": "2026-12-15T06:45:42Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_opencvmini-0.18.2-darwin_24-arm64.tar.gz"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 181100,
       "digest": "sha256:1f438125ef21a57bdca39ad1363d4815f9fae319895c0e827876ca52247de3cd",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:53Z",
       "updated_at": "2026-12-15T06:43:54Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-darwin_24-arm64.tar.gz"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 228059,
       "digest": "sha256:03cc59346cd794890eca3905927064e893a60718b79cae1071675ec3cebc2d87",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:07Z",
       "updated_at": "2026-12-15T06:44:08Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 237554,
       "digest": "sha256:ddcf24a151bf7b3f82a0caed031c90af6f5ba980f3a25d8918079579758045fc",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:47:20Z",
       "updated_at": "2026-12-15T06:47:21Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 211354,
       "digest": "sha256:32b2b6504265014fcfa2839107e04fd4cf9974a4a9e30d24ec71803f1bb71352",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:54Z",
       "updated_at": "2026-12-15T06:44:54Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 238141,
       "digest": "sha256:520e3d2df7c7741c97c0fed171a03465b030255bb45e4a007f24942673c41cec",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T07:01:44Z",
       "updated_at": "2026-12-15T07:01:45Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 238142,
       "digest": "sha256:19dff2d9f2614985cb6f623217c4e9aed183110a741519988ccf95831a3eb49c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:57:56Z",
       "updated_at": "2026-12-15T06:57:56Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-cuda-12-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 115667,
       "digest": "sha256:f56fe8a8a68d7c20bbf02f3eba5e5fdb3166437be5e0332c66e6524495dfd699",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:42:10Z",
       "updated_at": "2026-12-15T06:42:10Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-darwin_24-arm64.tar.gz"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 142834,
       "digest": "sha256:643468afcf30a3a29975fdf9d47a99908db7371f66e1e4c482cb073fb3c3290e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:15Z",
       "updated_at": "2026-12-15T06:45:15Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 148273,
       "digest": "sha256:9e732c66ba3110cab997ea09c1e9be706f4e91751ede199f05e76d20ec91df46",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T07:27:14Z",
       "updated_at": "2026-12-15T07:27:15Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 138231,
       "digest": "sha256:7a8d0529af4a3a9feceaa3726e188efc27f5e3bb48c390094bdc87d499e58b0c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:48Z",
       "updated_at": "2026-12-15T06:45:49Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 105671,
       "digest": "sha256:27e9fbca1ed30e88133381febf498390acdf6d384256aa37d045f45e0ae568a3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:41:47Z",
       "updated_at": "2026-12-15T06:41:48Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-darwin_24-arm64.tar.gz"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 132174,
       "digest": "sha256:0be954937c12d6d5b5972f22f30739acf1b091ae7b41f42fd69f269734da5ae5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:48Z",
       "updated_at": "2026-12-15T06:43:49Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 136608,
       "digest": "sha256:b67436c6c757ddd6874f898c348702b9f7e23d715f2c35d8a6277de98a9c2079",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:54:29Z",
       "updated_at": "2026-12-15T06:54:29Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 126377,
       "digest": "sha256:500c00be12af67a8a750d5210295cd4d4be8dddbbaf1fdf419c7e7db6b7c2b48",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:46:40Z",
       "updated_at": "2026-12-15T06:46:40Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 206607,
       "digest": "sha256:ddc1d7ba4f74668f11e45958ce7149d9f6e734733e21b5d9a8f223179e9efec3",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:07Z",
       "updated_at": "2026-12-15T06:44:07Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_aarch64.tar.gz"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 215614,
       "digest": "sha256:33c5b06289e8c9ba6a1c7d178dad7a85e7faa2191f12d4a0655d1cd1c70b8495",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:45:06Z",
       "updated_at": "2026-12-15T06:45:07Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 223077,
       "digest": "sha256:be4cfb3e770d04261b92a28b42951ae7a33d51d1f1707ca93b68212e65f58b98",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:53Z",
       "updated_at": "2026-12-15T06:43:54Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-ubuntu20.04_x86_64.tar.gz"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 292163,
       "digest": "sha256:4050008b89e3a235e24f0f7fab36c398b2bfc655678be961e867cd1bd166ae9c",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:44:25Z",
       "updated_at": "2026-12-15T06:44:26Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasm_bpf-0.18.2-manylinux_2_28_x86_64.tar.gz"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 285019,
       "digest": "sha256:e8a4423dfebe885765a1d4bbb0ca14cc1b641c8d7fc97ca8da7ea8af3da1f012",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-15T06:43:47Z",
       "updated_at": "2026-12-15T06:43:47Z",
       "browser_download_url": "https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasm_bpf-0.18.2-ubuntu20.04_x86_64.tar.gz"
