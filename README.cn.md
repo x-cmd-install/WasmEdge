@@ -41,118 +41,118 @@ x install WasmEdge
 
 ## 发布
 
-- **最新版本**: `0.19.0-rc.3` (2026-12-15)
-- **最近提交**: 2026-12-17
+- **最新版本**: `0.19.0` (2026-12-18)
+- **最近提交**: 2026-12-18
 - **Release 含资产**: 85 个
 
 ## 流行度
 
-- **Star**: 10,891 · **Fork**: 1,256 · **开放 issue**: 1,886 · **贡献者**: 287
+- **Star**: 10,891 · **Fork**: 1,261 · **开放 issue**: 1,887 · **贡献者**: 287
 
 ## 累计统计
 
-- **发布数**: 143 · **已合并 PR**: 2936 · **开放 PR**: 69 · **已关闭 issue**: 1783 · **开放 issue**: 103 · **提交数**: 5192
+- **发布数**: 144 · **已合并 PR**: 2937 · **开放 PR**: 70 · **已关闭 issue**: 1784 · **开放 issue**: 103 · **提交数**: 5193
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 8 | 106 | 38 | 29 | 22 | 141 |
-| last60d | 2026-10-18 | 10 | 172 | 47 | 66 | 30 | 251 |
-| 90d | 2026-09-18 | 17 | 225 | 49 | 82 | 31 | 351 |
-| last180d | 2026-06-20 | 23 | 405 | 55 | 141 | 33 | 620 |
-| 360d | 2025-12-22 | 45 | 684 | 60 | 236 | 47 | 1013 |
-| last720d | 2024-12-27 | 53 | 995 | 61 | 359 | 64 | 1408 |
+| 30d | 2026-11-18 | 9 | 92 | 39 | 30 | 22 | 142 |
+| last60d | 2026-10-19 | 11 | 168 | 45 | 67 | 28 | 252 |
+| 90d | 2026-09-19 | 17 | 226 | 50 | 83 | 31 | 352 |
+| last180d | 2026-06-21 | 24 | 406 | 56 | 142 | 33 | 621 |
+| 360d | 2025-12-23 | 46 | 683 | 61 | 237 | 47 | 1014 |
+| last720d | 2024-12-28 | 54 | 996 | 62 | 360 | 64 | 1407 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [sbom.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/sbom.tar.gz) | 10.3 KiB | `native/unknown` |
-| [SHA256SUM](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/SHA256SUM) | 10.4 KiB | `other` |
-| [WasmEdge-0.18.2-alpine3.23_aarch64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-alpine3.23_aarch64_static.tar.gz) | 99.9 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-alpine3.23_x86_64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-alpine3.23_x86_64_static.tar.gz) | 102.1 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-android_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-android_aarch64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-darwin_arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-darwin_arm64.tar.gz) | 56.7 MiB | `native/darwin/arm64` |
-| [WasmEdge-0.18.2-darwin_arm64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-darwin_arm64_static.tar.gz) | 92.1 MiB | `native/darwin/arm64` |
-| [WasmEdge-0.18.2-debian12_aarch64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-debian12_aarch64_static.tar.gz) | 82.7 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-debian12_x86_64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-debian12_x86_64_static.tar.gz) | 85.3 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-manylinux_2_28_aarch64.rpm](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.rpm) | 18.1 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.gz) | 24.2 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.xz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_aarch64.tar.xz) | 15.8 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-manylinux_2_28_x86_64.rpm](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.rpm) | 21.1 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.gz) | 26.1 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.xz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-manylinux_2_28_x86_64.tar.xz) | 18.6 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-src.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-src.tar.gz) | 3.8 MiB | `native/unknown` |
-| [WasmEdge-0.18.2-ubuntu20.04_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-ubuntu20.04_aarch64.tar.gz) | 32.5 MiB | `native/linux/arm64` |
-| [WasmEdge-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-ubuntu20.04_x86_64.tar.gz) | 33.9 MiB | `native/linux/x64` |
-| [WasmEdge-0.18.2-windows-msvc.msi](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows-msvc.msi) | 25.9 MiB | `native/win/x64` |
-| [WasmEdge-0.18.2-windows-msvc.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows-msvc.zip) | 25.9 MiB | `native/win/x64` |
-| [WasmEdge-0.18.2-windows.msi](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows.msi) | 24.3 MiB | `native/win/x64` |
-| [WasmEdge-0.18.2-windows.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-0.18.2-windows.zip) | 24.4 MiB | `native/win/x64` |
-| [WasmEdge-plugin-wasi_crypto-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-darwin_24-arm64.tar.gz) | 2.3 MiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_aarch64.tar.gz) | 1.6 MiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-manylinux_2_28_x86_64.tar.gz) | 1.7 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_crypto-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_crypto-0.18.2-ubuntu20.04_x86_64.tar.gz) | 1.8 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-bitnet-arm-tl1-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-arm-tl1-0.18.2-manylinux_2_28_aarch64.tar.gz) | 1.3 MiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-manylinux_2_28_x86_64.tar.gz) | 1.4 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.18.2-ubuntu20.04_x86_64.tar.gz) | 1.7 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_arm64.tar.gz) | 3.1 MiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-darwin_x86_64.tar.gz) | 3.1 MiB | `native/darwin/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_aarch64.tar.gz) | 3.4 MiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-manylinux_2_28_x86_64.tar.gz) | 3.7 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_aarch64.tar.gz) | 3.3 MiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-ubuntu20.04_x86_64.tar.gz) | 3.5 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-0.18.2-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-0.18.2-windows_x86_64.zip) | 3.2 MiB | `native/win/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-ubuntu20.04_x86_64.tar.gz) | 322.9 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-0.18.2-windows_x86_64.zip) | 232.3 MiB | `native/win/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz) | 188.9 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-ubuntu20.04_x86_64.tar.gz) | 3.5 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-ggml-noavx-0.18.2-windows_x86_64.zip) | 3.1 MiB | `native/win/x64` |
-| [WasmEdge-plugin-wasi_nn-mlx-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-mlx-0.18.2-darwin_24-arm64.tar.gz) | 27.8 MiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasi_nn-openvino-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-openvino-0.18.2-ubuntu20.04_x86_64.tar.gz) | 171.9 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-openvino-genai-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-openvino-genai-0.18.2-ubuntu20.04_x86_64.tar.gz) | 175.5 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_aarch64.tar.gz) | 594.8 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-manylinux_2_28_x86_64.tar.gz) | 675.6 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-piper-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-piper-0.18.2-ubuntu20.04_x86_64.tar.gz) | 578.4 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-pytorch-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-pytorch-0.18.2-manylinux_2_28_x86_64.tar.gz) | 320.2 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-pytorch-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-pytorch-0.18.2-ubuntu20.04_x86_64.tar.gz) | 184.2 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-darwin_24-arm64.tar.gz) | 136.3 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz) | 193.3 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz) | 203.6 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz) | 168.1 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-whisper-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-darwin_24-arm64.tar.gz) | 709.1 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_aarch64.tar.gz) | 761.9 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-manylinux_2_28_x86_64.tar.gz) | 868.0 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasi_nn-whisper-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasi_nn-whisper-0.18.2-ubuntu20.04_x86_64.tar.gz) | 1.1 MiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-darwin_24-arm64.tar.gz) | 453.3 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_aarch64.tar.gz) | 490.4 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-manylinux_2_28_x86_64.tar.gz) | 515.3 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_ffmpeg-0.18.2-ubuntu20.04_x86_64.tar.gz) | 547.4 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_image-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-darwin_24-arm64.tar.gz) | 176.9 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_aarch64.tar.gz) | 242.9 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-manylinux_2_28_x86_64.tar.gz) | 268.0 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_image-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_image-0.18.2-ubuntu20.04_x86_64.tar.gz) | 208.2 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_opencvmini-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_opencvmini-0.18.2-darwin_24-arm64.tar.gz) | 104.5 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-darwin_24-arm64.tar.gz) | 176.9 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_aarch64.tar.gz) | 222.7 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-manylinux_2_28_x86_64.tar.gz) | 232.0 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-0.18.2-ubuntu20.04_x86_64.tar.gz) | 206.4 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-cuda-11-0.18.2-ubuntu20.04_x86_64.tar.gz) | 232.6 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_stablediffusion-cuda-12-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_stablediffusion-cuda-12-0.18.2-ubuntu20.04_x86_64.tar.gz) | 232.6 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_tensorflow-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-darwin_24-arm64.tar.gz) | 113.0 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_aarch64.tar.gz) | 139.5 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-manylinux_2_28_x86_64.tar.gz) | 144.8 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_tensorflow-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflow-0.18.2-ubuntu20.04_x86_64.tar.gz) | 135.0 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-darwin_24-arm64.tar.gz) | 103.2 KiB | `native/darwin/arm64` |
-| [WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_aarch64.tar.gz) | 129.1 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-manylinux_2_28_x86_64.tar.gz) | 133.4 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_tensorflowlite-0.18.2-ubuntu20.04_x86_64.tar.gz) | 123.4 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_aarch64.tar.gz) | 201.8 KiB | `native/linux/arm64` |
-| [WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-manylinux_2_28_x86_64.tar.gz) | 210.6 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasmedge_zlib-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasmedge_zlib-0.18.2-ubuntu20.04_x86_64.tar.gz) | 217.8 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasm_bpf-0.18.2-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasm_bpf-0.18.2-manylinux_2_28_x86_64.tar.gz) | 285.3 KiB | `native/linux/x64` |
-| [WasmEdge-plugin-wasm_bpf-0.18.2-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.18.2/WasmEdge-plugin-wasm_bpf-0.18.2-ubuntu20.04_x86_64.tar.gz) | 278.3 KiB | `native/linux/x64` |
+| [sbom.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/sbom.tar.gz) | 10.0 KiB | `native/unknown` |
+| [SHA256SUM](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/SHA256SUM) | 10.4 KiB | `other` |
+| [WasmEdge-0.19.0-alpine3.23_aarch64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-alpine3.23_aarch64_static.tar.gz) | 101.0 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-alpine3.23_x86_64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-alpine3.23_x86_64_static.tar.gz) | 103.1 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-android_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-android_aarch64.tar.gz) | 1.5 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-darwin_arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-darwin_arm64.tar.gz) | 56.9 MiB | `native/darwin/arm64` |
+| [WasmEdge-0.19.0-darwin_arm64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-darwin_arm64_static.tar.gz) | 93.1 MiB | `native/darwin/arm64` |
+| [WasmEdge-0.19.0-debian12_aarch64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-debian12_aarch64_static.tar.gz) | 83.7 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-debian12_x86_64_static.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-debian12_x86_64_static.tar.gz) | 86.3 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-manylinux_2_28_aarch64.rpm](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_aarch64.rpm) | 18.3 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_aarch64.tar.gz) | 24.5 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-manylinux_2_28_aarch64.tar.xz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_aarch64.tar.xz) | 16.0 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-manylinux_2_28_x86_64.rpm](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_x86_64.rpm) | 21.4 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_x86_64.tar.gz) | 26.4 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-manylinux_2_28_x86_64.tar.xz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-manylinux_2_28_x86_64.tar.xz) | 18.8 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-src.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-src.tar.gz) | 4.2 MiB | `native/unknown` |
+| [WasmEdge-0.19.0-ubuntu20.04_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-ubuntu20.04_aarch64.tar.gz) | 32.8 MiB | `native/linux/arm64` |
+| [WasmEdge-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-ubuntu20.04_x86_64.tar.gz) | 34.2 MiB | `native/linux/x64` |
+| [WasmEdge-0.19.0-windows-msvc.msi](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-windows-msvc.msi) | 26.3 MiB | `native/win/x64` |
+| [WasmEdge-0.19.0-windows-msvc.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-windows-msvc.zip) | 26.3 MiB | `native/win/x64` |
+| [WasmEdge-0.19.0-windows.msi](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-windows.msi) | 24.7 MiB | `native/win/x64` |
+| [WasmEdge-0.19.0-windows.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-0.19.0-windows.zip) | 24.7 MiB | `native/win/x64` |
+| [WasmEdge-plugin-wasi_crypto-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_crypto-0.19.0-darwin_24-arm64.tar.gz) | 2.3 MiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasi_crypto-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_crypto-0.19.0-manylinux_2_28_aarch64.tar.gz) | 1.6 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_crypto-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_crypto-0.19.0-manylinux_2_28_x86_64.tar.gz) | 1.7 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_crypto-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_crypto-0.19.0-ubuntu20.04_x86_64.tar.gz) | 1.8 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-bitnet-arm-tl1-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-bitnet-arm-tl1-0.19.0-manylinux_2_28_aarch64.tar.gz) | 1.3 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.19.0-manylinux_2_28_x86_64.tar.gz) | 1.6 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-bitnet-x86-tl2-0.19.0-ubuntu20.04_x86_64.tar.gz) | 1.8 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-darwin_arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-darwin_arm64.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-darwin_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-darwin_x86_64.tar.gz) | 3.8 MiB | `native/darwin/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-manylinux_2_28_aarch64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-manylinux_2_28_x86_64.tar.gz) | 4.7 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-ubuntu20.04_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-ubuntu20.04_aarch64.tar.gz) | 4.1 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-ubuntu20.04_x86_64.tar.gz) | 4.5 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-0.19.0-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-0.19.0-windows_x86_64.zip) | 4.1 MiB | `native/win/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-cuda-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-cuda-0.19.0-ubuntu20.04_x86_64.tar.gz) | 468.9 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-cuda-0.19.0-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-cuda-0.19.0-windows_x86_64.zip) | 334.7 MiB | `native/win/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-cuda-11-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-cuda-11-0.19.0-ubuntu20.04_x86_64.tar.gz) | 273.2 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-noavx-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-noavx-0.19.0-ubuntu20.04_x86_64.tar.gz) | 4.5 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-ggml-noavx-0.19.0-windows_x86_64.zip](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-ggml-noavx-0.19.0-windows_x86_64.zip) | 4.0 MiB | `native/win/x64` |
+| [WasmEdge-plugin-wasi_nn-mlx-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-mlx-0.19.0-darwin_24-arm64.tar.gz) | 43.8 MiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasi_nn-openvino-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-openvino-0.19.0-ubuntu20.04_x86_64.tar.gz) | 170.4 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-openvino-genai-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-openvino-genai-0.19.0-ubuntu20.04_x86_64.tar.gz) | 174.8 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-piper-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-piper-0.19.0-manylinux_2_28_aarch64.tar.gz) | 630.8 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-piper-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-piper-0.19.0-manylinux_2_28_x86_64.tar.gz) | 804.8 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-piper-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-piper-0.19.0-ubuntu20.04_x86_64.tar.gz) | 670.7 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-pytorch-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-pytorch-0.19.0-manylinux_2_28_x86_64.tar.gz) | 320.7 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-pytorch-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-pytorch-0.19.0-ubuntu20.04_x86_64.tar.gz) | 183.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-darwin_24-arm64.tar.gz) | 135.4 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-manylinux_2_28_aarch64.tar.gz) | 193.8 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-manylinux_2_28_x86_64.tar.gz) | 204.0 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-tensorflowlite-0.19.0-ubuntu20.04_x86_64.tar.gz) | 167.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-whisper-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-whisper-0.19.0-darwin_24-arm64.tar.gz) | 1.9 MiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasi_nn-whisper-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-whisper-0.19.0-manylinux_2_28_aarch64.tar.gz) | 1.2 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasi_nn-whisper-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-whisper-0.19.0-manylinux_2_28_x86_64.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasi_nn-whisper-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasi_nn-whisper-0.19.0-ubuntu20.04_x86_64.tar.gz) | 1.4 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-darwin_24-arm64.tar.gz) | 463.8 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-manylinux_2_28_aarch64.tar.gz) | 528.0 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-manylinux_2_28_x86_64.tar.gz) | 539.8 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_ffmpeg-0.19.0-ubuntu20.04_x86_64.tar.gz) | 564.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_image-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_image-0.19.0-darwin_24-arm64.tar.gz) | 176.4 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_image-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_image-0.19.0-manylinux_2_28_aarch64.tar.gz) | 242.1 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_image-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_image-0.19.0-manylinux_2_28_x86_64.tar.gz) | 268.0 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_image-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_image-0.19.0-ubuntu20.04_x86_64.tar.gz) | 208.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_opencvmini-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_opencvmini-0.19.0-darwin_24-arm64.tar.gz) | 105.3 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-darwin_24-arm64.tar.gz) | 17.2 MiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-manylinux_2_28_aarch64.tar.gz) | 17.5 MiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-manylinux_2_28_x86_64.tar.gz) | 18.3 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-0.19.0-ubuntu20.04_x86_64.tar.gz) | 17.3 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-cuda-11-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-cuda-11-0.19.0-ubuntu20.04_x86_64.tar.gz) | 163.1 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_stablediffusion-cuda-12-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_stablediffusion-cuda-12-0.19.0-ubuntu20.04_x86_64.tar.gz) | 162.5 MiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_tensorflow-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflow-0.19.0-darwin_24-arm64.tar.gz) | 108.1 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_tensorflow-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflow-0.19.0-manylinux_2_28_aarch64.tar.gz) | 139.1 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_tensorflow-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflow-0.19.0-manylinux_2_28_x86_64.tar.gz) | 143.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_tensorflow-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflow-0.19.0-ubuntu20.04_x86_64.tar.gz) | 129.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-darwin_24-arm64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-darwin_24-arm64.tar.gz) | 101.1 KiB | `native/darwin/arm64` |
+| [WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-manylinux_2_28_aarch64.tar.gz) | 129.4 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-manylinux_2_28_x86_64.tar.gz) | 134.1 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_tensorflowlite-0.19.0-ubuntu20.04_x86_64.tar.gz) | 119.9 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_zlib-0.19.0-manylinux_2_28_aarch64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_zlib-0.19.0-manylinux_2_28_aarch64.tar.gz) | 189.6 KiB | `native/linux/arm64` |
+| [WasmEdge-plugin-wasmedge_zlib-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_zlib-0.19.0-manylinux_2_28_x86_64.tar.gz) | 197.7 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasmedge_zlib-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasmedge_zlib-0.19.0-ubuntu20.04_x86_64.tar.gz) | 198.6 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasm_bpf-0.19.0-manylinux_2_28_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasm_bpf-0.19.0-manylinux_2_28_x86_64.tar.gz) | 335.8 KiB | `native/linux/x64` |
+| [WasmEdge-plugin-wasm_bpf-0.19.0-ubuntu20.04_x86_64.tar.gz](https://github.com/WasmEdge/WasmEdge/releases/download/0.19.0/WasmEdge-plugin-wasm_bpf-0.19.0-ubuntu20.04_x86_64.tar.gz) | 331.7 KiB | `native/linux/x64` |
 
 ## 改进这些数据
 
@@ -163,4 +163,4 @@ WasmEdge 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T11:04:12Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:02:19Z._
