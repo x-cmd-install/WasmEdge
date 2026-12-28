@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,901 · **Forks**: 1,265 · **Open issues**: 1,905 · **Contributors**: 289
+- **Stars**: 10,902 · **Forks**: 1,268 · **Open issues**: 1,908 · **Contributors**: 289
 
 ## Totals (cumulative)
 
-- **Releases**: 144 · **Merged PRs**: 2959 · **Open PRs**: 66 · **Closed issues**: 1820 · **Open issues**: 85 · **Commits**: 5215
+- **Releases**: 144 · **Merged PRs**: 2959 · **Open PRs**: 67 · **Closed issues**: 1824 · **Open issues**: 84 · **Commits**: 5215
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 9 | 85 | 37 | 39 | 26 | 123 |
-| last60d | 2026-10-28 | 9 | 172 | 46 | 68 | 30 | 259 |
-| 90d | 2026-09-28 | 17 | 228 | 52 | 98 | 33 | 356 |
-| last180d | 2026-06-30 | 23 | 398 | 56 | 150 | 33 | 615 |
-| 360d | 2026-01-01 | 42 | 694 | 58 | 259 | 42 | 1023 |
-| last720d | 2025-01-06 | 54 | 1010 | 59 | 382 | 56 | 1417 |
+| 30d | 2026-11-28 | 9 | 83 | 40 | 36 | 26 | 95 |
+| last60d | 2026-10-29 | 9 | 172 | 50 | 69 | 32 | 256 |
+| 90d | 2026-09-29 | 17 | 222 | 56 | 98 | 35 | 330 |
+| last180d | 2026-07-01 | 23 | 396 | 60 | 150 | 35 | 564 |
+| 360d | 2026-01-02 | 42 | 694 | 62 | 259 | 44 | 1018 |
+| last720d | 2025-01-07 | 54 | 1007 | 63 | 383 | 58 | 1413 |
 
 ## Release assets
 
@@ -163,4 +163,4 @@ Install metadata for WasmEdge lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:41:25Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:54:42Z._
